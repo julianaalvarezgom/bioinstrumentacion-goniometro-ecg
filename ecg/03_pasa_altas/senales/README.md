@@ -2,7 +2,7 @@
 
 Circuitos de adquisición y filtrado de señal, con las placas fabricadas, su diseño en KiCad, la simulación en Proteus y los videos de las pruebas en el osciloscopio.
 
-> Las partes entre `[corchetes]` son datos que solo tú sabes. Complétalas o bórralas antes de subir.
+
 
 ## Simulación
 
